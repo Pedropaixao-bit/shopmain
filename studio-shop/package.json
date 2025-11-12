@@ -1,0 +1,26 @@
+{
+  "name": "studio-shop",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "sanity dev",
+    "start": "sanity start",
+    "build": "sanity build",
+    "deploy": "sanity deploy",
+    "lint": "eslint ."
+  },
+  "dependencies": {
+    "@sanity/vision": "^4.15.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "sanity": "^4.15.0",
+    "styled-components": "^6.1.19"
+  },
+  "devDependencies": {
+    "@sanity/eslint-config-studio": "^4.0.0",
+    "@types/react": "^18.2.14",
+    "@types/react-dom": "^18.2.6",
+    "eslint": "^8.57.0",
+    "typescript": "^5.1.6"
+  }
+}
